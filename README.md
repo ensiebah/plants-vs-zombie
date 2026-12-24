@@ -8,7 +8,6 @@ This project was developed as part of the **Basic Programming** course at Amirka
 
 ## 🎮 Game Preview
 
-\<!-- Add your main game screenshot below -->
 
 ![Game Preview](assets/screenshots/game-preview.png)
 \<p align="center">   \<i>Gameplay preview — Replace this image with an actual screenshot of the game.\</i> \</p>
@@ -37,13 +36,13 @@ The game features four playable episodes, each introducing different gameplay sc
 
 ### Main Menu
 
-\<!-- Add main menu screenshot -->
+
 
 ![Main Menu](assets/screenshots/main-menu.png)
 
 ### Gameplay
 
-\<!-- Add gameplay screenshot -->
+
 
 ![Gameplay](assets/screenshots/gameplay.png)
 

@@ -10,7 +10,7 @@ This project was developed as part of the **Basic Programming** course at Amirka
 
 
 ![Game Preview](assets/screenshots/game-preview.png)
-\<p align="center">   \<i>Gameplay preview — Replace this image with an actual screenshot of the game.\</i> \</p>
+
 
 ## 📖 Overview
 

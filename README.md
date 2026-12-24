@@ -10,8 +10,7 @@ This project was developed as part of the **Basic Programming** course at Amirka
 
 \<!-- Add your main game screenshot below -->
 
-\<p align="center">   \<img src="assets/screenshots/game-preview\.png" width="85%" alt="Main game preview"/> \</p>
-
+![Game Preview](assets/screenshots/game-preview.png)
 \<p align="center">   \<i>Gameplay preview — Replace this image with an actual screenshot of the game.\</i> \</p>
 
 ## 📖 Overview
@@ -40,14 +39,13 @@ The game features four playable episodes, each introducing different gameplay sc
 
 \<!-- Add main menu screenshot -->
 
-\<p align="center">   \<img src="assets/screenshots/main-menu.png" width="75%" alt="Main menu"/> \</p>
+![Main Menu](assets/screenshots/main-menu.png)
 
 ### Gameplay
 
 \<!-- Add gameplay screenshot -->
 
-\<p align="center">   \<img src="assets/screenshots/gameplay.png" width="75%" alt="Gameplay"/> \</p>
-
+![Gameplay](assets/screenshots/gameplay.png)
 
 
 ## 🛠️ Technologies

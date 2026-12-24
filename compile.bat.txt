@@ -1,0 +1,11 @@
+@echo off
+echo در حال کامپایل پروژه...
+cd /d "D:\c\project"
+if not exist build mkdir build
+cd build
+cmake -G "MinGW Makefiles" ..
+mingw32-make
+echo.
+echo اگر خطایی نبود، برنامه ساخته شد!
+echo برای اجرا: my_game.exe
+pause
